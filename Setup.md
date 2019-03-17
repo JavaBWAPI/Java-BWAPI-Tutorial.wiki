@@ -1,10 +1,10 @@
 # Setup
 To setup the environment to write our bots we will need
 
-### Windows
+## Windows
 Developing on Linux/MacOS/Other just isn't as easy at the moment. If you do not have a Windows machine you could use a Virtual Machine or install Windows along side Linux/MacOS/Other
 
-### StarCraft:Broodwar 1.16.1
+## StarCraft:Broodwar 1.16.1
 At the moment Remastered is **not** yet supported, the only working version is 1.16.1. You can however run v1.16.1 alongside Remastered without needing to uninstall Remastered
 
 For this tutorial from now on, when refered to **StarCraft** it will mean **StarCraft:Broodwar v1.16.1**
@@ -12,7 +12,37 @@ For this tutorial from now on, when refered to **StarCraft** it will mean **Star
 If you do not own StarCraft you can download it by following the simple instructions on [iccup](https://iccup.com/sc_start.html) **or** download it for free from [BattleNet](https://www.blizzard.com) and and [manually](http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe) downgrade it to v1.16.1
  
 In this tutorial we have StarCraft installed in `C:\starcraft\`
-![](https://raw.githubusercontent.com/JasperGeurtz/JavaBWAPITutorial/master/tutorial/images/setup/starcraft-install.png?token=AJo70sAbE46sqndLphc0p7JiQFurCgN5ks5cl47gwA%3D%3D)
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/01.starcraft-install.png)
+
+## BWAPI & Chaoslauncher
+To start writing our bot we will need to download [BWAPI](https://github.com/bwapi/bwapi) which will let us interface with the game. This will also install the **Chaoslauncher** for us, which lets us inject BWAPI and run StarCraft automatically once everything is correctly setup.
+
+### 0) 2017 Redistributable
+First if not installed, install the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/15/release/vc_redist.x64.exe) as this is a required dependency to make BWAPI work.
+
+### 1) BWAPI v4.2.0
+For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi/releases/tag/v4.2.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports. Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.2.0/BWAPI_Setup.VS.15.7.3.exe) and install it using the default configuration
+
+We might need to point it to where we installed StarCraft, select `C:\starcraft`
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png) ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
+
+Now we just continue using the default configuration, if everything went correctly we should get asked if we want to launch the **Chaoslauncher**, which we want to.
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
+
+### 2) Chaoslauncer
+In the Chaoslauncher, tick the boxes `BWAPI 4.2.0. Injector [RELEASE]` to inject BWAPI v4.2.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
+
+Next go to the `Settings` tab in the Chaoslauncher and **un**tick the `Warn about missing adminprivilegues` box and hit `OK`
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/06.dont-warn-admin.png)
+
+Now just hit `Start` and if everything went correctly we should now see StarCraft!
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/07.first-boot.png)
 
 ### Java JDK & IDE
 For this tutorial we will be using Java8 & IntelliJ, but any later Java version and other IDE ([Eclipse](https://www.eclipse.org/) etc.) should also work
@@ -21,11 +51,9 @@ If not installed download the latest [Java 8 JDK](https://www.oracle.com/technet
 
 If not installed download and install an IDE like [IntelliJ Community](https://www.jetbrains.com/idea/download/#section=windows)
 
-### BWAPI
-To start writing our bot we will need to download [BWAPI](https://github.com/bwapi/bwapi) which will let us interface with the game
+### Creating the new project
+In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an existing one).
 
-For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi/releases/tag/v4.2.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports
+For this tutorial we will be using [Maven](https://maven.apache.org/) project management tool so select Maven and 1.8 as project SDK. Next give your project a name (ArtifactId) and groupname (GroupId).
 
-Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.2.0/BWAPI_Setup.VS.15.7.3.exe) and install it using the default configuration
-
-You might need to point it to where we installed StarCraft, select `C:\starcraft`
+We should now see a very minimal `pom.xml` (the `pom` lets us configure our project, add libraries etc.)
