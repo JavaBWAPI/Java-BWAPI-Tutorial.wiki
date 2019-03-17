@@ -76,6 +76,8 @@ We should now see a very minimal `pom.xml` (the `pom` lets us configure our proj
 
 Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library
 
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/12.jbwapi.png)
+
 ### 4.3) Creating our bot
 In `src/main/java` create a new Class named `ExampleBot` or whichever name we want (just edit the code accordingly) and add the following code to the new Class.
 
@@ -110,3 +112,4 @@ public class ExampleBot extends DefaultBWListener {
 ```
 If we now run the program by hitting the small green arrow button next to our Main method we should get `Game table mapping not found` in a loop
 
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/13.bot.png)
