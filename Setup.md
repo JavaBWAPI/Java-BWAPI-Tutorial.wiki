@@ -1,5 +1,3 @@
-[← previous](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Tutorial) | [next →](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Gather)
-
 To setup the environment to write our bot we will need
 
 ## 0) Windows
