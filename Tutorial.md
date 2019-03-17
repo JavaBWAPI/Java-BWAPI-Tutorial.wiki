@@ -10,8 +10,15 @@ In this tutorial we will learn to:
  - **Scout** the enemy player(s)
  - **Attack** the enemy player(s)
 
+
 From there on we will continue onto more advanced topics such as:
  - **Openings** to generate and follow (aka buildorders)
  - **Upgrade&Tech** to unlock new units or abilities
  - **Micro** specific army units
- - **Simulate Combat** using ASS [ASS](https://github.com/JavaBWAPI/ass)
+ - **Simulate Combat** using [ASS](https://github.com/JavaBWAPI/ass) to find out if you should attack or retreat
+
+
+Finally we can package, test and deploy our bot on the ladder by:
+ - **Packaging** using your package manager
+ - **Test** your bot using [Droplauncher](https://github.com/adakitesystems/DropLauncher) and [sc-docker](https://github.com/Bytekeeper/sc-docker)
+ - **Uploading** to [SSCAIT](https://sscaitournament.com/)
