@@ -1,10 +1,10 @@
 # Setup
 To setup the environment to write our bots we will need
 
-## Windows
+## 0) Windows
 Developing on Linux/MacOS/Other just isn't as easy at the moment. If you do not have a Windows machine you could use a Virtual Machine or install Windows along side Linux/MacOS/Other
 
-## StarCraft:Broodwar 1.16.1
+## 1) StarCraft:Broodwar 1.16.1
 At the moment Remastered is **not** yet supported, the only working version is 1.16.1. You can however run v1.16.1 alongside Remastered without needing to uninstall Remastered
 
 For this tutorial from now on, when refered to **StarCraft** it will mean **StarCraft:Broodwar v1.16.1**
@@ -14,13 +14,13 @@ If you do not own StarCraft you can download it by following the simple instruct
 In this tutorial we have StarCraft installed in `C:\starcraft\`
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/01.starcraft-install.png)
 
-## BWAPI & Chaoslauncher
+## 2) BWAPI & Chaoslauncher
 To start writing our bot we will need to download [BWAPI](https://github.com/bwapi/bwapi) which will let us interface with the game. This will also install the **Chaoslauncher** for us, which lets us inject BWAPI and run StarCraft automatically once everything is correctly setup.
 
-### 0) 2017 Redistributable
+### 2.0) 2017 Redistributable
 First if not installed, install the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/15/release/vc_redist.x64.exe) as this is a required dependency to make BWAPI work.
 
-### 1) BWAPI v4.2.0
+### 2.1) BWAPI v4.2.0
 For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi/releases/tag/v4.2.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports. Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.2.0/BWAPI_Setup.VS.15.7.3.exe) and install it using the default configuration
 
 We might need to point it to where we installed StarCraft, select `C:\starcraft`
@@ -31,7 +31,7 @@ Now we just continue using the default configuration, if everything went correct
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
 
-### 2) Chaoslauncer
+### 2.2) Chaoslauncer
 In the Chaoslauncher, tick the boxes `BWAPI 4.2.0. Injector [RELEASE]` to inject BWAPI v4.2.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
@@ -44,16 +44,32 @@ Now just hit `Start` and if everything went correctly we should now see StarCraf
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/07.first-boot.png)
 
-### Java JDK & IDE
+### 3) Java JDK & IDE
 For this tutorial we will be using Java8 & IntelliJ, but any later Java version and other IDE ([Eclipse](https://www.eclipse.org/) etc.) should also work
 
+### 3.1) Java
 If not installed download the latest [Java 8 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install it using the default configuration
 
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/08.java.png)
+
+(did you know that **3 Billion Devices Run Java** :D)
+
+### 3.2) IntelliJ IDE
 If not installed download and install an IDE like [IntelliJ Community](https://www.jetbrains.com/idea/download/#section=windows)
 
-## Creating the new project
-In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an existing one).
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/09.intellij.png)
 
-For this tutorial we will be using [Maven](https://maven.apache.org/) project management tool so select Maven and 1.8 as project SDK. Next give your project a name (ArtifactId) and groupname (GroupId).
+## 4) Launching our bot using **JBWAPI**
+In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an existing one)
 
+### 4.1) Initialise new project
+For this tutorial we will be using [Maven](https://maven.apache.org/) project management tool (but you can also use other tools like [Gradle](https://gradle.org/) etc.). Select Maven and 1.8 as project SDK. Next give your project a name (ArtifactId) and groupname (GroupId)
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/10.new-project.png)
+
+### 4.2) Adding **JBWAPI**
 We should now see a very minimal `pom.xml` (the `pom` lets us configure our project, add libraries etc.)
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/11.pom.png)
+
+Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library
