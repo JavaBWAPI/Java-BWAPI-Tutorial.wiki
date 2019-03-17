@@ -11,7 +11,7 @@ For this tutorial from now on, when refered to **StarCraft** it will mean **Star
 If you do not own StarCraft you can download it by following the simple instructions (clicking on ` Full version of Starcraft BroodWar v1.16.1`) on [iccup](https://iccup.com/sc_start.html) **or** download it for free from [BattleNet](https://www.blizzard.com) and and [manually](http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe) downgrade it to v1.16.1
  
 In this tutorial we have StarCraft installed in `C:\starcraft\`
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/01.starcraft-install.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/01.starcraft-install.png)
 
 ## 2) BWAPI & Chaoslauncher
 To start writing our bot we will need to download [BWAPI](https://github.com/bwapi/bwapi) which will let us interface with the game. This will also install the **Chaoslauncher** for us, which lets us inject BWAPI and run StarCraft automatically once everything is correctly setup.
@@ -24,24 +24,24 @@ For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi
 
 We might need to point it to where we installed StarCraft, select `C:\starcraft`
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png) ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png) ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
 
 Now we just continue using the default configuration, if everything went correctly we should get asked if we want to launch the **Chaoslauncher**, which we want to.
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
 
 ### 2.2) Chaoslauncer
 In the Chaoslauncher, tick the boxes `BWAPI 4.2.0. Injector [RELEASE]` to inject BWAPI v4.2.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
 
 Next go to the `Settings` tab in the Chaoslauncher and **un**tick the `Warn about missing adminprivilegues` box and hit `OK`
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/06.dont-warn-admin.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/06.dont-warn-admin.png)
 
 Now just hit `Start` and if everything went correctly we should now see StarCraft!
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/07.first-boot.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/07.first-boot.png)
 
 You can safely close StarCraft now
 
@@ -51,14 +51,14 @@ For this tutorial we will be using Java8 & IntelliJ, but any later Java version 
 ### 3.1) Java
 If not installed download the latest [Java 8 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install it using the default configuration
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/08.java.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/08.java.png)
 
 (did you know that **3 Billion Devices Run Java** :D)
 
 ### 3.2) IntelliJ IDE
 If not installed download and install an IDE like [IntelliJ Community](https://www.jetbrains.com/idea/download/#section=windows)
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/09.intellij.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/09.intellij.png)
 
 ## 4) Launching our bot using **JBWAPI**
 In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an existing one)
@@ -66,16 +66,16 @@ In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an exis
 ### 4.1) Initialise new project
 For this tutorial we will be using [Maven](https://maven.apache.org/) project management tool (but you can also use other tools like [Gradle](https://gradle.org/) etc.). Select Maven and 1.8 as project SDK. Next give your project a name (ArtifactId) and groupname (GroupId)
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/10.new-project.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/10.new-project.png)
 
 ### 4.2) Adding **JBWAPI**
 We should now see a very minimal `pom.xml` (the `pom` lets us configure our project, add libraries etc.)
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/11.pom.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/11.pom.png)
 
 Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/12.jbwapi.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/12.jbwapi.png)
 
 Be sure to either **Import Changes** or **Enable Auto-Import** for Maven when IntelliJ asks for this!
 
@@ -113,7 +113,7 @@ public class ExampleBot extends DefaultBWListener {
 ```
 If we now run the program by hitting the small green arrow button next to our Main method we should get `Game table mapping not found` in a loop
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/13.bot.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/13.bot.png)
 
 Now you can stop the bot (by hitting the red button in the topright corner) because we still need to do some tiny steps before everything works
 
@@ -122,7 +122,7 @@ To automate running our bot too run against the builtin AI on a specific map we 
 
 You can find `bwapi.ini` in `C:\starcraft\bwapi-data\`.
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/14.bwapi.ini.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/14.bwapi.ini.png)
 
 Open the file with for example Notepad and paste the following setup
 ```ini
@@ -153,17 +153,17 @@ Close and restart the Chaoslauncher (also make sure StarCraft is closed), if you
 
 Simply hit `Start` and voila!
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/15.everything.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/15.everything.png)
 
 You can **un**tick the `Show tips at startup` if you get this message.
 
 If everything went correctly you should now see `Hello World!` between the minerals (if you selected Destination as a map)
 
-![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/16.helloworld.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/16.helloworld.png)
 
 ## 5) End
-If you followed this very convoluted hello world tutorial very precisely but still got errors on the way please create an [issue](https://github.com/JasperGeurtz/JavaBWAPITutorial/issues) precisely describing the error and on which step you got it.
+If you followed this very convoluted hello world tutorial very precisely but still got errors on the way please create an [issue](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/issues) precisely describing the error and on which step you got it.
 
-Our adventure continues in the next tutorial where we will start to [Gather](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Gather) some minerals and explore the JBWAPI API, see you there!
+Our adventure continues in the next tutorial where we will start to [Gather](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Gather) some minerals and explore the JBWAPI API, see you there!
 
 [← previous](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Tutorial) | [next →](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Gather)
