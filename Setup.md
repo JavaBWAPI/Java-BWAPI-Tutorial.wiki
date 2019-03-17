@@ -44,6 +44,8 @@ Now just hit `Start` and if everything went correctly we should now see StarCraf
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/07.first-boot.png)
 
+You can safely close StarCraft now
+
 ### 3) Java JDK & IDE
 For this tutorial we will be using Java8 & IntelliJ, but any later Java version and other IDE ([Eclipse](https://www.eclipse.org/) etc.) should also work
 
@@ -73,3 +75,38 @@ We should now see a very minimal `pom.xml` (the `pom` lets us configure our proj
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/11.pom.png)
 
 Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library
+
+### 4.3) Creating our bot
+In `src/main/java` create a new Class named `ExampleBot` or whichever name we want (just edit the code accordingly) and add the following code to the new Class.
+
+```Java
+import bwapi.BWClient;
+import bwapi.DefaultBWListener;
+import bwapi.Game;
+
+public class ExampleBot extends DefaultBWListener {
+    BWClient bwClient;
+    Game game;
+
+    @Override
+    public void onStart() {
+        game = bwClient.getGame();
+    }
+
+    @Override
+    public void onFrame() {
+        game.drawTextScreen(100, 100, "Hello World!");
+    }
+
+    void run() {
+        bwClient = new BWClient(this);
+        bwClient.startGame();
+    }
+    
+    public static void main(String[] args) {
+        new ExampleBot().run();
+    }
+}
+```
+If we now run the program by hitting the small green arrow button next to our Main method we should get `Game table mapping not found` in a loop
+
