@@ -1,1 +1,0 @@
-[← previous](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Tutorial) | [next →](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Gather)
