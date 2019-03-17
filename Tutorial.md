@@ -22,3 +22,5 @@ Finally we can package, test and deploy our bot on the ladder by:
  - **Packaging** using your package manager
  - **Test** your bot using [Droplauncher](https://github.com/adakitesystems/DropLauncher) and [sc-docker](https://github.com/Bytekeeper/sc-docker)
  - **Uploading** to [SSCAIT](https://sscaitournament.com/)
+
+[next →](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup)
