@@ -112,3 +112,34 @@ public class ExampleBot extends DefaultBWListener {
 If we now run the program by hitting the small green arrow button next to our Main method we should get `Game table mapping not found` in a loop
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/13.bot.png)
+
+Now you can stop the bot [by hitting the red button in the topright corner) because we still need to do some tiny steps before everything works
+
+### 4.4) Setting up bwapi.ini
+To automate running our bot too run against the builtin AI on a specific map we have to edit the `bwapi.ini` file. Otherwise you will always need to select everything (map, players etc.) manually every time.
+
+You can find `bwapi.ini` in `C:\starcraft\bwapi-data\`.
+
+
+Open the file with for example Notepad and paste the following setup
+```ini
+[auto_menu]
+auto_menu = SINGLE_PLAYER
+pause_dbg = OFF
+lan_mode = Local Area Network (UDP)
+auto_restart = ON
+map = 'maps/BroodWar/ICCup Destination 1.1.scx'
+game =
+mapiteration = RANDOM
+race = Terran
+enemy_count = 1
+enemy_race = Terran
+game_type = MELEE
+wait_for_min_players = 2
+[starcraft]
+sound = OFF
+screenshots = gif
+drop_players = ON
+```
+
+Change the `map`, `race` and `enemy_race` to your liking
