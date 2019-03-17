@@ -12,6 +12,7 @@ For this tutorial from now on, when refered to **StarCraft** it will mean **Star
 If you do not own StarCraft you can download it by following the simple instructions on [iccup](https://iccup.com/sc_start.html) **or** download it for free from [BattleNet](https://www.blizzard.com) and and [manually](http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe) downgrade it to v1.16.1
  
 In this tutorial we have StarCraft installed in `C:\starcraft\`
+![](https://raw.githubusercontent.com/JasperGeurtz/JavaBWAPITutorial/master/tutorial/images/setup/starcraft-install.png?token=AJo70sAbE46sqndLphc0p7JiQFurCgN5ks5cl47gwA%3D%3D)
 
 ### Java JDK & IDE
 For this tutorial we will be using Java8 & IntelliJ, but any later Java version and other IDE ([Eclipse](https://www.eclipse.org/) etc.) should also work
