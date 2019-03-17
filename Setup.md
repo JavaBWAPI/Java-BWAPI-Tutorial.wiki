@@ -51,7 +51,7 @@ If not installed download the latest [Java 8 JDK](https://www.oracle.com/technet
 
 If not installed download and install an IDE like [IntelliJ Community](https://www.jetbrains.com/idea/download/#section=windows)
 
-### Creating the new project
+# Creating the new project
 In IntelliJ (or your preferred IDE) create a `New Project` (**or** clone an existing one).
 
 For this tutorial we will be using [Maven](https://maven.apache.org/) project management tool so select Maven and 1.8 as project SDK. Next give your project a name (ArtifactId) and groupname (GroupId).
