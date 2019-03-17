@@ -165,3 +165,5 @@ If everything went correctly you should now see `Hello World!` between the miner
 If you followed this very convoluted hello world tutorial very precisely but still got errors on the way please create an [issue](https://github.com/JasperGeurtz/JavaBWAPITutorial/issues) precisely describing the error and on which step you got it.
 
 Our adventure continues in the next tutorial where we will start to [Gather](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Gather) some minerals and explore the JBWAPI API, see you there!
+
+[← previous](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Tutorial) | [next →](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Gather)
