@@ -1,4 +1,3 @@
-# Setup
 To setup the environment to write our bots we will need
 
 ## 0) Windows
