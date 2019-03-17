@@ -77,6 +77,8 @@ Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/J
 
 ![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/12.jbwapi.png)
 
+Be sure to either **Import Changes** or **Enable Auto-Import** for Maven when IntelliJ asks for this!
+
 ### 4.3) Creating our bot
 In `src/main/java` create a new Class named `ExampleBot` or whichever name we want (just edit the code accordingly) and add the following code to the new Class.
 
@@ -120,6 +122,7 @@ To automate running our bot too run against the builtin AI on a specific map we 
 
 You can find `bwapi.ini` in `C:\starcraft\bwapi-data\`.
 
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/14.bwapi.ini.png)
 
 Open the file with for example Notepad and paste the following setup
 ```ini
@@ -142,4 +145,23 @@ screenshots = gif
 drop_players = ON
 ```
 
-Change the `map`, `race` and `enemy_race` to your liking
+Change the `map`, `race` and `enemy_race` to your liking.
+
+Now **Run** your bot again
+
+Close and restart the Chaoslauncher (also make sure StarCraft is closed), if you can't find the Chaoslauncher it should be installed under `C:/Users/USERNAME/BWAPI/Chaoslauncher/`
+
+Simply hit `Start` and voila!
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/15.everything.png)
+
+You can **un**tick the `Show tips at startup` if you get this message.
+
+If everything went correctly you should now see `Hello World!` between the minerals (if you selected Destination as a map)
+
+![](https://github.com/JasperGeurtz/JavaBWAPITutorial/raw/master/tutorial/images/setup/16.helloworld.png)
+
+## 5) End
+If you followed this very convoluted hello world tutorial very precisely but still got errors on the way please create an [issue](https://github.com/JasperGeurtz/JavaBWAPITutorial/issues) precisely describing the error and on which step you got it.
+
+Our adventure continues in the next tutorial where we will start to [Gather](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Gather) some minerals and explore the JBWAPI API, see you there!
