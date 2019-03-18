@@ -24,7 +24,7 @@ For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi
 
 We might need to point it to where we installed StarCraft, select `C:\starcraft`
 
-![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png) ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
+![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png)![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
 
 Now we just continue using the default configuration, if everything went correctly we should get asked if we want to launch the **Chaoslauncher**, which we want to.
 
