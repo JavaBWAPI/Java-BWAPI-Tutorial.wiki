@@ -19,8 +19,8 @@ To start writing our bot we will need to download [BWAPI](https://github.com/bwa
 ### 2.0) 2017 Redistributable
 First if not installed, install the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/15/release/vc_redist.x64.exe) as this is a required dependency to make BWAPI work.
 
-### 2.1) BWAPI v4.2.0
-For this tutorial we will be using [BWAPI v4.2.0](https://github.com/bwapi/bwapi/releases/tag/v4.2.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports. Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.2.0/BWAPI_Setup.VS.15.7.3.exe) and install it using the default configuration
+### 2.1) BWAPI v4.4.0
+For this tutorial we will be using [BWAPI v4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports. Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.4.0/BWAPI_Setup.exe) and install it using the default configuration
 
 We might need to point it to where we installed StarCraft, select `C:\starcraft`
 
@@ -31,7 +31,7 @@ Now we just continue using the default configuration, if everything went correct
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
 
 ### 2.2) Chaoslauncer
-In the Chaoslauncher, tick the boxes `BWAPI 4.2.0. Injector [RELEASE]` to inject BWAPI v4.2.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
+In the Chaoslauncher, tick the boxes `BWAPI 4.4.0. Injector [RELEASE]` to inject BWAPI v4.4.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
 
