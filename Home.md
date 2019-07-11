@@ -3,7 +3,7 @@ Welcome to the tutorial for Java bots for StarCraft:Broodwar using [JBWAPI](http
 
 In this tutorial we will learn to:
  - **[Setup](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Setup)** the environment
- - **Gather** our first minerals
+ - **[Gather](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Gather)** our first minerals
  - **Train** our first units
  - **Build** our first buildings
  - **Expand** on the map
