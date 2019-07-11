@@ -17,7 +17,7 @@ In this tutorial we have StarCraft installed in `C:\starcraft\`
 To start writing our bot we will need to download [BWAPI](https://github.com/bwapi/bwapi) which will let us interface with the game. This will also install the **Chaoslauncher** for us, which lets us inject BWAPI and run StarCraft automatically once everything is correctly setup.
 
 ### 2.0) 2017 Redistributable
-First if not installed, install the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/15/release/vc_redist.x64.exe) as this is a required dependency to make BWAPI work.
+First if not installed, install the [Microsoft Visual C++ 2017 Redistributable](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/all_vcredist_x86.zip) as this is a required dependency to make BWAPI work.
 
 ### 2.1) BWAPI v4.4.0
 For this tutorial we will be using [BWAPI v4.4.0](https://github.com/bwapi/bwapi/releases/tag/v4.4.0) as this is the latest version that [JBWAPI](https://github.com/JavaBWAPI/JBWAPI) currently supports. Download the [installer](https://github.com/bwapi/bwapi/releases/download/v4.4.0/BWAPI_Setup.exe) and install it using the default configuration
@@ -26,12 +26,12 @@ We might need to point it to where we installed StarCraft, select `C:\starcraft`
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/02.missing-starcraft.png)![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/03.locate-starcraft.png)
 
-Now we just continue using the default configuration, if everything went correctly we should get asked if we want to launch the **Chaoslauncher**, which we want to.
+Now we just continue using the default configuration, if everything went correctly we should get asked if we want to launch the **Chaoslauncher**, which we want to. If any issues arise in the following steps using the Chaoslauncher, try starting it with admin privileges.
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/04.launch-chaoslauncher.png)
 
 ### 2.2) Chaoslauncer
-In the Chaoslauncher, tick the boxes `BWAPI 4.4.0. Injector [RELEASE]` to inject BWAPI v4.4.0 and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
+In the Chaoslauncher, tick the boxes `BWAPI 4.X.Y. Injector [RELEASE]` to inject BWAPI and `W-MODE 1.02` to launch StarCraft windowed. Optionally you can also check `APMAlert (1.16.1)` to view your APM
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
 
@@ -131,6 +131,7 @@ auto_menu = SINGLE_PLAYER
 pause_dbg = OFF
 lan_mode = Local Area Network (UDP)
 auto_restart = ON
+% choose a map that exists in the maps folder
 map = 'maps/BroodWar/ICCup Destination 1.1.scx'
 game =
 mapiteration = RANDOM
@@ -157,7 +158,7 @@ Simply hit `Start` and voila!
 
 You can **un**tick the `Show tips at startup` if you get this message.
 
-If everything went correctly you should now see `Hello World!` between the minerals (if you selected Destination as a map)
+If everything went correctly you should now see `Hello World!` somewhere on the map.
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/16.helloworld.png)
 
