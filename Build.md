@@ -38,7 +38,7 @@ if (self.supplyTotal() - self.supplyUsed() <= 2 && self.supplyTotal() <= 400) {
 
 }
 ```
-**Note:** because of how *StarCraft* works, `Zerglings` being only half a supply on the screen, supply in BWAPI is doubled compared to the number that the game displays. A simple worker therefore costs **2** supply (as counted within BWAPI), and a supply building gives double of what you see on the screen. In the end it is the same, only this can be confusing for beginners when starting to work with BWAPI.
+**Note:** because of how *StarCraft* works, `Zerglings` being only half a supply on the screen (0.5), supply in BWAPI is doubled compared to the number that the game displays. A Zergling costs 1 supply and a worker therefore costs **2** supply (as counted within BWAPI), and a supply building gives double of what you see on the screen. In the end it is the same, only this can be confusing for beginners when starting to work with BWAPI.
 
 You can easily check for yourself with these handy methods
 ```Java
