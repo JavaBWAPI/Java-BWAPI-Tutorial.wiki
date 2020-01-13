@@ -1,6 +1,6 @@
 Welcome to the tutorial for Java bots for StarCraft:Broodwar using [JBWAPI](https://github.com/JavaBWAPI/JBWAPI)
 
-**NOTE**: this tutorial is only meant to explore the JBWAPI API as fully as possible, not to build the best bot possible, you would and should probably approach your own creation differently!
+**NOTE: this tutorial is only meant to explore the JBWAPI API as fully as possible, not to build the best bot possible, you would and should probably approach your own creation differently!**
 
 In this tutorial we will learn to:
  - **[Setup](https://github.com/JasperGeurtz/JavaBWAPITutorial/wiki/Setup)** the environment
