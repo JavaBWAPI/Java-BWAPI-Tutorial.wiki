@@ -26,11 +26,15 @@ Furthermore the `canMake(target, builder)` method in `Game` is used to check if 
 
 Finally training a unit is a simple as
 ```Java
-trainer.train(toTrain)
+trainer.train(toTrain);
 ```
 Another more specific example would be
 ```Java
-commandCenter.train(UnitType.Terran_SCV)
+commandCenter.train(UnitType.Terran_SCV);
+```
+Our `Zerg` friends should use
+```Java
+larva.morph(UnitType.Zerg_Drone);
 ```
 
 After this short example on how to train units, let's dive into how to build some [Buildings](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Build)!
