@@ -21,6 +21,8 @@ for (Unit trainer : self.getUnits()) {
 
 ![](https://raw.githubusercontent.com/JavaBWAPI/Java-BWAPI-Tutorial/master/tutorial/images/train/1.train.png)
 
+A cool thing is that these new workers will automatically start gathering because of the gathering code we wrote in `onUnitComplete`!
+
 The `buildsWhat()` method in `UnitType` is used to check what a specific Unit can build.
 Furthermore the `canMake(target, builder)` method in `Game` is used to check if we can currently build this unit (e.g. have all the necessary prerequisites.
 
