@@ -1,12 +1,12 @@
 To setup the environment to write our bot we will need
 
 ## 0) Windows
-Developing on Linux/MacOS/Other just isn't as easy at the moment. If you do not have a Windows machine you could use a Virtual Machine or install Windows along side Linux/MacOS/Other
+It is recommended to develop your bot on Windows, as everything is native on it. However using `wine` you don't have to, see this [tutorial](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Developing-JVM-bots-on-MacOS-and-Linux)
 
 ## 1) StarCraft:Broodwar 1.16.1
 At the moment Remastered is **not** yet supported, the only working version is 1.16.1. You can however run v1.16.1 alongside Remastered without needing to uninstall Remastered
 
-For this tutorial from now on, when refered to **StarCraft** it will mean **StarCraft:Broodwar v1.16.1**
+For this tutorial from now on, when referred to **StarCraft** it will mean **StarCraft:Broodwar v1.16.1**
 
 If you do not own StarCraft you can download it by following the simple instructions (clicking on ` Full version of Starcraft BroodWar v1.16.1`) on [iccup](https://iccup.com/sc_start.html) **or** download it for free from [BattleNet](https://www.blizzard.com) and and [manually](http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe) downgrade it to v1.16.1
  
@@ -35,7 +35,7 @@ In the Chaoslauncher, tick the boxes `BWAPI 4.X.Y. Injector [RELEASE]` to inject
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/05.inject-bwapi.png)
 
-Next go to the `Settings` tab in the Chaoslauncher and **un**tick the `Warn about missing adminprivilegues` box and hit `OK`
+Next go to the `Settings` tab in the Chaoslauncher and **un**tick the `Warn about missing adminprivileges` box and hit `OK`
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/06.dont-warn-admin.png)
 
