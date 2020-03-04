@@ -2,7 +2,7 @@ Developping JVM bots on MacOS/Linux is actually quite easy as the generated jar'
 
 This makes it easy to: 
  - **code** & **compile** on MacOS/Linux
- - **run** the `StarCraft`, `Chaoslauncher`and the `jar` in [wine](https://www.winehq.org/)
+ - **run** `StarCraft`, `Chaoslauncher`and the `jar` in [wine](https://www.winehq.org/)
 
 ## 1) Installing required packages
 ### wine
