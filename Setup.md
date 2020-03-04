@@ -8,9 +8,10 @@ At the moment Remastered is **not** yet supported, the only working version is 1
 
 For this tutorial from now on, when referred to **StarCraft** it will mean **StarCraft:Broodwar v1.16.1**
 
-If you do not own StarCraft you can download it:
- - using this [link](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/files/Starcraft_1161.zip) provided by David Churchill (from UAlbertaBot)
- - **or** by clicking on `Full version of Starcraft BroodWar v1.16.1` on [iccup](https://iccup.com/sc_start.html)
+If you do not own the correct StarCraft version you can download it (AT YOUR OWN RISK):
+ - using this [link](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/files/Starcraft_1161.zip) provided by David Churchill (from [UAlbertaBot](https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions))
+ - **or** this [link](http://files.theabyss.ru/sc/starcraft.zip) provided by [iccup](https://iccup.com/sc_start.html)
+
  
 In this tutorial we have StarCraft installed in `C:\starcraft\`
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/01.starcraft-install.png)
