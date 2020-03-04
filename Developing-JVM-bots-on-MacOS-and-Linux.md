@@ -130,7 +130,7 @@ $ wine /home/USERNAME/.wine/drive_c/Program\ Files/AdoptOpenJDK/jdk-8.0.242.08-h
 **Run Chaoslauncher**
 
 ```
-$ wine /home/USERNAME/.wine/drive_c/users/USERNAME/BWAPI/Chaoslauncher/Chaorlauncher.exe
+$ wine /home/USERNAME/.wine/drive_c/users/USERNAME/BWAPI/Chaoslauncher/Chaoslauncher.exe
 ```
 
 Start a game, and *voila*, there should be "Hello World" written somewhere on the StarCraft screen!
@@ -138,7 +138,7 @@ Start a game, and *voila*, there should be "Hello World" written somewhere on th
 ![Ubuntu Example](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/blob/master/tutorial/images/unix/ubuntu-example.png)
 
 
-You can edit/modify build your own bot out of this template.
+You can edit/modify build your own bot out of this template. You'll probably also want to create a little script that executes building and running the jar & chaoslauncher via wine to make everything a little easier
 
 I hope this tutorial was helpful and have fun creating your own bot on Mac or Linux!
 
