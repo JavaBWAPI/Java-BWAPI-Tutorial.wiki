@@ -19,6 +19,20 @@ If you don't have a `.wine` folder in your home folder yet. You can generate one
 $ winecfg
 ```
 
+**Note**
+From MacOS Catalina on, 32-bit binaries are not supported anymore.
+
+However you can still use `wine` by running the command `wine64` instead:
+```bash
+$ brew cask install xquartz
+...
+$ brew cask install wine-stable
+...
+$ wine64 --version
+wine-5.0
+$ wine64 something  # to generate the .wine folder
+```
+
 ### starcraft
 Follow the instructions [here](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup/_edit#1-starcraftbroodwar-1161)
 
