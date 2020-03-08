@@ -1,4 +1,4 @@
-Developping JVM bots on Linux, MacOS (<=10.4) and other OS's that `wine` and `java` work on is actually quite easy as the generated jar's are platform independant.
+Developping JVM bots on Linux, MacOS (<=10.4) and other OS's that `wine` and `java` work on, is actually quite easy as the generated jar's are platform independant.
 
 This makes it easy to: 
  - **code** & **compile** on MacOS/Linux
