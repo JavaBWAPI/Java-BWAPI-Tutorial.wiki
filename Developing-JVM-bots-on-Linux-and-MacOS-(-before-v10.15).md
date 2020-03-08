@@ -4,6 +4,10 @@ This makes it easy to:
  - **code** & **compile** on MacOS/Linux
  - **run** `StarCraft`, `Chaoslauncher`and the `jar` in [wine](https://www.winehq.org/)
 
+**Note**
+From MacOS Catalina on (v10.15), 32-bit binaries are not supported anymore, and thus BWAPI and StarCraft can't be run anymore because `wine` can't execute 32-bit binaries on this platform.
+There is no way to solve this.
+
 ## 1) Installing required packages
 ### wine
 Install `wine` for your operating system by following the instructions [here](https://wiki.winehq.org/Download)
@@ -18,10 +22,6 @@ If you don't have a `.wine` folder in your home folder yet. You can generate one
 ```bash
 $ winecfg
 ```
-
-**Note**
-From MacOS Catalina on (v10.15), 32-bit binaries are not supported anymore, and thus BWAPI and StarCraft can't be run anymore because `wine` can't execute 32-bit binaries on this platform.
-There is no way to solve this.
 
 ### starcraft
 Follow the instructions [here](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#1-starcraftbroodwar-1161)
