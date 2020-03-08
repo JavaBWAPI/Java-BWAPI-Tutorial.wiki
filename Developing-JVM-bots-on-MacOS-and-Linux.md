@@ -34,7 +34,7 @@ $ wine64 something  # to generate the .wine folder
 ```
 
 ### starcraft
-Follow the instructions [here](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup/_edit#1-starcraftbroodwar-1161)
+Follow the instructions [here](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#1-starcraftbroodwar-1161)
 
 But move everything to `.wine/drive_c/starcraft/` instead
 ```bash
@@ -64,7 +64,7 @@ $ wine BWAPI_Setup.exe
 Select StarCraft from your wine `C:/` drive when prompted.
 
 
-Follow the the [remaining Chaoslauncher instructions](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup/_edit#22-chaoslauncer) from the main tutorial.
+Follow the the [remaining Chaoslauncher instructions](hhttps://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#2-bwapi--chaoslauncher) from the main tutorial.
 
 ### openjdk
 Download and install the Java JDK 8 **Windows** variant
