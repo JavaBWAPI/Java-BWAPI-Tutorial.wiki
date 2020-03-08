@@ -20,18 +20,8 @@ $ winecfg
 ```
 
 **Note**
-From MacOS Catalina on, 32-bit binaries are not supported anymore.
-
-However you can still use `wine` by running the command `wine64` instead:
-```bash
-$ brew cask install xquartz
-...
-$ brew cask install wine-stable
-...
-$ wine64 --version
-wine-5.0
-$ wine64 something  # to generate the .wine folder
-```
+From MacOS Catalina on (v10.15), 32-bit binaries are not supported anymore, and thus BWAPI and StarCraft can't be run anymore because `wine` can't execute 32-bit binaries on this platform.
+There is no way to solve this.
 
 ### starcraft
 Follow the instructions [here](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#1-starcraftbroodwar-1161)
