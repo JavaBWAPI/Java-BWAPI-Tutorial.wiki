@@ -76,7 +76,37 @@ We should now see a very minimal `pom.xml` (the `pom` lets us configure our proj
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/11.pom.png)
 
-Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library
+Next follow the `usage` instructions in the [JBWAPI Readme](https://github.com/JavaBWAPI/JBWAPI/blob/develop/README.md#usage) to add JBWAPI as a library.
+
+It should look similar to the following 
+```xml
+?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org</groupId>
+    <artifactId>examplebot</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.github.JavaBWAPI</groupId>
+            <artifactId>JBWAPI</artifactId>
+            <version>UPDATE-THIS-TO-LATEST-VERSION</version>
+        </dependency>
+    </dependencies>
+
+</project>
+```
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/12.jbwapi.png)
 
