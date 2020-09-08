@@ -1,7 +1,7 @@
 To setup the environment to write our bot we will need
 
 ## 0) Windows
-It is recommended to develop your bot on Windows, as everything is native on it. However using `wine` you don't have to, see this [tutorial](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Developing-JVM-bots-on-MacOS-and-Linux)
+It is recommended to develop your bot on Windows, as everything is native on it. However using `wine` you don't have to, see this [tutorial](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Developing-JVM-bots-on-Linux-and-MacOS)
 
 ## 1) StarCraft:Broodwar 1.16.1
 At the moment Remastered is **not** yet supported, the only working version is 1.16.1. You can however run v1.16.1 alongside Remastered without needing to uninstall Remastered
