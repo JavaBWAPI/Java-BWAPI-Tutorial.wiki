@@ -13,7 +13,7 @@ for (Unit trainer : self.getUnits()) {
     if (unitType.isBuilding() && !unitType.buildsWhat().isEmpty()) {
         UnitType toTrain = unitType.buildsWhat().get(0);
         if (game.canMake(toTrain, trainer)) {
-            trainer.train(toTrain));
+            trainer.train(toTrain);
         }
     }
 }
