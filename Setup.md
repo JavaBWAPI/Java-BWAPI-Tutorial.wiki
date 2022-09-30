@@ -150,6 +150,13 @@ If we now run the program by hitting the small green arrow button next to our Ma
 
 Now you can stop the bot (by hitting the red button in the topright corner) because we still need to do some tiny steps before everything works
 
+#### Note
+If you are using a JVM with a version 9+, make sure to use JBWAPI v2.0+.
+
+If you have an error while compiling you can try to disable the `--release` setting
+
+![](https://raw.githubusercontent.com/JavaBWAPI/Java-BWAPI-Tutorial/master/tutorial/images/setup/13.note.png)
+
 ### 4.4) Setting up bwapi.ini
 To automate running our bot too run against the builtin AI on a specific map we have to edit the `bwapi.ini` file. Otherwise you will always need to select everything (map, players etc.) manually every time.
 
