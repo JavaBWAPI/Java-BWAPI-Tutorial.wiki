@@ -52,7 +52,7 @@ You can safely close StarCraft now
 For this tutorial we will be using Java8 & IntelliJ, but any later Java version and other IDE ([Eclipse](https://www.eclipse.org/) etc.) should also work
 
 ### 3.1) Java
-If not installed download the latest [Java 8 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install it using the default configuration
+If not installed download the latest [Java 8 JDK](https://adoptium.net/temurin/releases?version=8) and install it using the default configuration (newer JDK's might work, but may need some [changes](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup/#note) in the settings
 
 ![](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/raw/master/tutorial/images/setup/08.java.png)
 
@@ -153,7 +153,7 @@ Now you can stop the bot (by hitting the red button in the topright corner) beca
 #### Note
 If you are using a JVM with a version 9+, make sure to use JBWAPI v2.0+.
 
-If you have an error while compiling you can try to disable the `--release` setting
+If you have an error while compiling you can try to **disable** the `--release` setting
 
 ![](https://raw.githubusercontent.com/JavaBWAPI/Java-BWAPI-Tutorial/master/tutorial/images/setup/13.note.png)
 
