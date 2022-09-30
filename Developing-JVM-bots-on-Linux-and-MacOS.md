@@ -54,11 +54,11 @@ $ wine BWAPI_Setup.exe
 Select StarCraft from your wine `C:/` drive when prompted.
 
 
-Follow the the [remaining Chaoslauncher instructions](hhttps://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#2-bwapi--chaoslauncher) from the main tutorial.
+Follow the the [remaining Chaoslauncher instructions](https://github.com/JavaBWAPI/Java-BWAPI-Tutorial/wiki/Setup#2-bwapi--chaoslauncher) from the main tutorial.
 
 ### openjdk
 Download and install the Java JDK 8 **Windows** variant
-(I recommend getting a recent build from [AdoptOpenJDK](https://adoptopenjdk.net/)
+(for example from [Adoptium](https://adoptium.net/temurin/releases/?version=8) )
 
 And install it via `wine`
 ```bash
