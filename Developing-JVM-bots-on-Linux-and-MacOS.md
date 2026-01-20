@@ -9,7 +9,7 @@ This makes it easy to:
 ## 1) Installing required packages
 ### wine
 Install `wine` for your operating system by following the instructions [here](https://wiki.winehq.org/Download)
-Any recent (11.0+) version should work.
+Any recent (9.0+) version should work.
 
 ```bash
 $ wine --version
