@@ -1,21 +1,19 @@
-Developping JVM bots on Linux, MacOS (<=10.4) and other OS's that `wine` and `java` work on, is actually quite easy as the generated jar's are platform independant.
+Developping JVM bots on Linux, MacOS and other OS's that `wine` and `java` work on, is actually quite easy as the generated jar's are platform independant.
 
 This makes it easy to: 
  - **code** & **compile** on MacOS/Linux
  - **run** `StarCraft`, `Chaoslauncher`and the `jar` in [wine](https://www.winehq.org/)
 
 **Note**
-From MacOS Catalina on (v10.15), 32-bit binaries are not supported anymore, and thus BWAPI and StarCraft can't be run anymore because `wine` can't execute 32-bit binaries on this platform.
-There is no way to solve this.
 
 ## 1) Installing required packages
 ### wine
 Install `wine` for your operating system by following the instructions [here](https://wiki.winehq.org/Download)
-Any recent (4.0+) version should work.
+Any recent (11.0+) version should work.
 
 ```bash
 $ wine --version
-wine-5.0
+wine-11.0
 ```
 
 If you don't have a `.wine` folder in your home folder yet. You can generate one using
